@@ -1,0 +1,26 @@
+.table {
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.titleRow th {
+  background-color: #4b0082;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+td {
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #111111;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e6e6fa;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}

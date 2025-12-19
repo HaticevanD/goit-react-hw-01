@@ -1,0 +1,37 @@
+.container {
+  display: flex;
+  justify-content: center; /* yatay ortala */
+  align-items: center; /* dikey ortala */
+  min-height: 100vh; /* ekranın tamamı kadar yüksek yap */
+}
+
+.table {
+  border-collapse: collapse;
+  width: 80%; /* genişliği ayarla */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Başlıklar koyu mor */
+.titleRow th {
+  background-color: #4b0082;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Hücreler ortalanacak */
+td {
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+/* Zebra pattern satırlar */
+tbody tr:nth-child(even) {
+  background-color: #e6e6fa; /* açık mor */
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff; /* beyaz */
+}
