@@ -1,10 +1,10 @@
 import "./App.css";
-import Profile from "./components/Profile";
+import Profile from "./components/Profile/Profile";
 import userData from "./userData.json";
-import FriendList from "./components/FriendList";
+import FriendList from "./components/FriendList/FriendList";
 import friends from "./friends.json";
 import transactions from "./transactions.json";
-import TransactionHistory from "./components/TransactionHistory";
+import TransactionHistory from "./components/TransactionHistory/TransactionHistory";
 
 const App = () => {
   return (

@@ -1,6 +1,6 @@
 import css from "./TransactionHistory.module.css";
 
-import Table from "./Table";
+import Table from "../Table/Table";
 const TransactionHistory = ({ items }) => {
   return (
     <div className={css.container}>
